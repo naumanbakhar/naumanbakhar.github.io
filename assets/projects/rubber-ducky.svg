@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="title desc">
+<title id="title">Rubber Ducky — Windows USB security awareness</title><desc id="desc">Stylized USB device and shield against a navy technical background. Educational illustration.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#142d40"/></linearGradient>
+<linearGradient id="teal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#74ffe0"/><stop offset="1" stop-color="#13b6ac"/></linearGradient>
+<linearGradient id="metal" x1="0" x2="1"><stop stop-color="#8192a3"/><stop offset=".45" stop-color="#d8e4ec"/><stop offset="1" stop-color="#718398"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7cb1cb" stroke-opacity=".075"/></pattern>
+<radialGradient id="light"><stop stop-color="#27ccbd" stop-opacity=".23"/><stop offset="1" stop-color="#27ccbd" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="640" rx="32" fill="url(#bg)"/><rect width="1280" height="640" rx="32" fill="url(#grid)"/>
+<ellipse cx="950" cy="315" rx="406" ry="300" fill="url(#light)"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<rect x="72" y="68" width="276" height="37" rx="18.5" fill="#153e48" stroke="#36c5b5"/><circle cx="94" cy="86.5" r="5" fill="#6af6db"/>
+<text x="110" y="92" font-size="15" letter-spacing="1.5" font-weight="650" fill="#8ff9e5">CYBERSECURITY CASE STUDY</text>
+<text x="69" y="204" fill="#f5f8fc" font-size="88" font-weight="800" letter-spacing="-4">RUBBER</text>
+<text x="69" y="294" fill="url(#teal)" font-size="88" font-weight="800" letter-spacing="-4">DUCKY</text>
+<text x="74" y="352" fill="#f5f8fc" font-size="31" font-weight="600">WINDOWS USB SECURITY</text>
+<path d="M74 386H560" stroke="#5d859a" stroke-opacity=".6"/>
+<text x="74" y="431" font-size="23" fill="#b9c9d8">Understand the risk. Strengthen the endpoint.</text>
+<text x="74" y="470" font-size="20" fill="#88a2b5">Awareness  /  Defense  /  Responsible research</text>
+<rect x="74" y="543" width="241" height="36" rx="8" fill="#102936" stroke="#3b6275"/>
+<text x="91" y="566" font-size="14" fill="#b5d8df" font-weight="600" letter-spacing=".7">DOCUMENTATION ONLY</text>
+<text x="74" y="609" font-size="15" fill="#849fb3">NAUMAN BAKHAR • SECURITY PORTFOLIO</text>
+</g>
+<g transform="translate(925 296)">
+<circle r="245" fill="none" stroke="#397384" stroke-width="1.5" stroke-dasharray="3 10"/>
+<circle r="211" fill="#0a202b" fill-opacity=".5" stroke="#245a64" stroke-width="1.5"/>
+<path d="M-211 0H-244M211 0H244M0-211V-244M0 211V244" stroke="#73edda" stroke-width="3" opacity=".7"/>
+<g transform="rotate(-24)">
+<rect x="-73" y="-151" width="146" height="298" rx="30" fill="#09141e" stroke="#63828f" stroke-width="4"/>
+<rect x="-57" y="-132" width="114" height="261" rx="24" fill="#203641" stroke="#355765" stroke-width="2"/>
+<rect x="-45" y="-212" width="90" height="68" rx="5" fill="url(#metal)" stroke="#e9f3f8" stroke-width="2"/>
+<rect x="-25" y="-195" width="16" height="18" rx="2" fill="#293c49"/><rect x="9" y="-195" width="16" height="18" rx="2" fill="#293c49"/>
+<rect x="-31" y="-102" width="62" height="7" rx="3.5" fill="#65f0da"/>
+<path d="M0-50V32M0-50l-18 21M0-50l18 21M0-2l28-22V-45M0 13l-27-15v-20" fill="none" stroke="#b7d4d8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cy="32" r="7" fill="#a9ded8"/><circle cx="-27" cy="-23" r="6" fill="#a9ded8"/><rect x="22" y="-51" width="12" height="12" rx="2" fill="#a9ded8"/>
+<text y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#9ab5bd" letter-spacing="3">USB</text>
+</g>
+<g transform="translate(124 125)">
+<circle r="76" fill="#0d2530" stroke="#69eed8" stroke-width="3"/>
+<path d="M0-47L43-29V0C43 24 18 45 0 53-18 45-43 24-43 0V-29Z" fill="#164852" stroke="#76efde" stroke-width="3"/>
+<path d="M-18 3l13 13L21-12" stroke="#d6fff6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g></g>
+<path d="M694 540h55l32-32h49M1100 90h52v56" stroke="#65d2c4" stroke-width="2" fill="none" opacity=".55"/><circle cx="694" cy="540" r="5" fill="#66decf"/>
+</svg>
